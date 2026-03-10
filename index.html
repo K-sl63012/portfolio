@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalwa Shiva Lakshmi | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+color:white;
+line-height:1.6;
+}
+
+header{
+text-align:center;
+padding:80px 20px;
+animation:fadeIn 2s ease;
+}
+
+header h1{
+font-size:48px;
+}
+
+header p{
+margin-top:10px;
+font-size:18px;
+opacity:0.9;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+background:rgba(0,0,0,0.3);
+padding:15px;
+position:sticky;
+top:0;
+backdrop-filter:blur(10px);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+}
+
+h2{
+font-size:32px;
+margin-bottom:20px;
+border-left:4px solid #00e5ff;
+padding-left:10px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:12px;
+margin-top:20px;
+transition:0.4s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.skills span{
+background:#00e5ff;
+color:black;
+padding:8px 15px;
+border-radius:20px;
+font-size:14px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.3);
+margin-top:40px;
+}
+
+a{
+color:#00e5ff;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(-20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Kalwa Shiva Lakshmi</h1>
+<p>B.Tech Computer Science | AI • ML • Cybersecurity</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certificates</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="reveal">
+<h2>About Me</h2>
+
+<div class="card">
+<p>
+Computer Science undergraduate passionate about Artificial Intelligence,
+Machine Learning, and Cybersecurity. I enjoy building projects,
+learning new technologies, and exploring research in intelligent systems.
+</p>
+</div>
+
+</section>
+
+<section id="skills" class="reveal">
+
+<h2>Technical Skills</h2>
+
+<div class="card skills">
+
+<span>Java</span>
+<span>Python</span>
+<span>Artificial Intelligence</span>
+<span>Machine Learning</span>
+<span>Cybersecurity</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>Problem Solving</span>
+
+</div>
+
+</section>
+
+<section id="projects" class="reveal">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>AI Chatbot</h3>
+<p>Rule-based conversational chatbot built using Python and NLP basics.</p>
+</div>
+
+<div class="card">
+<h3>Password Strength Checker</h3>
+<p>Java application that analyzes password complexity and security.</p>
+</div>
+
+<div class="card">
+<h3>Java Problem Solving</h3>
+<p>Collection of Java programs focusing on OOP and logic building.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certifications" class="reveal">
+
+<h2>Certifications</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>AI Agents Intensive Course</h3>
+<p>Google</p>
+</div>
+
+<div class="card">
+<h3>Introduction to Cybersecurity</h3>
+<p>Cisco Networking Academy</p>
+</div>
+
+<div class="card">
+<h3>Digital Application Fundamentals</h3>
+<p>NASSCOM</p>
+</div>
+
+<div class="card">
+<h3>AI & Machine Learning Virtual Internship</h3>
+<p>AICTE</p>
+</div>
+
+<div class="card">
+<h3>Ethical Hacking Virtual Internship</h3>
+<p>AICTE</p>
+</div>
+
+<div class="card">
+<h3>Java Full Stack Development Program</h3>
+<p>AICTE</p>
+</div>
+
+<div class="card">
+<h3>Generative AI & Deep Learning</h3>
+<p>AICTE</p>
+</div>
+
+<div class="card">
+<h3>AI Prompt Engineering</h3>
+<p>edX</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="education" class="reveal">
+
+<h2>Education</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>B.Tech – Computer Science and Engineering</h3>
+<p>Santhiram Engineering College, Andhra Pradesh</p>
+<p>2023 – 2027 (Expected)</p>
+<p><b>CGPA:</b> 9.01 / 10</p>
+</div>
+
+<div class="card">
+<h3>Intermediate (Class XII)</h3>
+<p>Narayana Junior College, Hyderabad</p>
+<p>Graduated: June 2022</p>
+<p><b>Percentage:</b> 92%</p>
+</div>
+
+<div class="card">
+<h3>Class X (State Board)</h3>
+<p>Narayana High School, Hyderabad</p>
+<p>Graduated: March 2020</p>
+<p><b>Percentage:</b> 99%</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="reveal">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p>Email: kalwasl63012@gmail.com</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/kalwa-shiva-lakshmi" target="_blank">
+linkedin.com/in/kalwa-shiva-lakshmi
+</a>
+</p>
+
+<p>
+GitHub:
+<a href="https://github.com/K-sl63012" target="_blank">
+github.com/K-sl63012
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Kalwa Shiva Lakshmi | Portfolio</p>
+
+</footer>
+
+<script>
+
+function reveal(){
+var reveals=document.querySelectorAll(".reveal");
+
+for(var i=0;i<reveals.length;i++){
+
+var windowHeight=window.innerHeight;
+var elementTop=reveals[i].getBoundingClientRect().top;
+var elementVisible=150;
+
+if(elementTop < windowHeight - elementVisible){
+reveals[i].classList.add("active");
+}
+
+}
+}
+
+window.addEventListener("scroll",reveal);
+
+</script>
+
+</body>
+</html>
